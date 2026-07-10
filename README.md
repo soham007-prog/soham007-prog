@@ -30,6 +30,7 @@
 
 - LinkedIn: linkedin.com/in/soham-saini-84b66537a
 - Email: sohamsaini007@gmail.com
+- Resume: https://flowcv.com/resume/u3c2o4e0s0ik
  
 
 ---
