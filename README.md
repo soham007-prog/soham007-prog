@@ -34,4 +34,5 @@
 
 ---
 
-> 💡 "Think of me as a flexible function, always improving for better results and teamwork." [citation:5]<img width="1520" height="655" alt="image" src="https://github.com/user-attachments/assets/f735c1a6-36ee-4643-8dcd-7b9f3036ee52" />
+> 💡 "Think of me as a flexible function, always improving for better results and teamwork."
+> 
